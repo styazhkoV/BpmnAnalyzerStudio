@@ -22,7 +22,9 @@
 /Users/alexsnow/.nuget/packages/avalonia.win32/12.1.4/lib/net10.0/Avalonia.Win32.Automation.dll
 /Users/alexsnow/.nuget/packages/avalonia.win32/12.1.4/lib/net10.0/Avalonia.Win32.dll
 /Users/alexsnow/.nuget/packages/avalonia.x11/12.1.4/lib/net10.0/Avalonia.X11.dll
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Application/obj/Release/net10.0/ref/BpmnAnalyzer.Application.dll
 /Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Core/obj/Release/net10.0/ref/BpmnAnalyzer.Core.dll
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Infrastructure/obj/Release/net10.0/ref/BpmnAnalyzer.Infrastructure.dll
 /Users/alexsnow/.nuget/packages/communitytoolkit.mvvm/8.2.2/lib/net6.0/CommunityToolkit.Mvvm.dll
 /Users/alexsnow/.nuget/packages/documentformat.openxml/3.0.2/lib/net8.0/DocumentFormat.OpenXml.dll
 /Users/alexsnow/.nuget/packages/documentformat.openxml.framework/3.0.2/lib/net8.0/DocumentFormat.OpenXml.Framework.dll

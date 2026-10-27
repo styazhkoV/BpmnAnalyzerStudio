@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BpmnAnalyzer.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a7af3c7ed021c737014b86785fd9aa9f37a7298")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4156c2588515550fcbb6a3588eb6bff7a7fc5d33")]
 [assembly: System.Reflection.AssemblyProductAttribute("BpmnAnalyzer.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BpmnAnalyzer.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

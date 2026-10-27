@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BpmnAnalyzer.Desktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8961e033c6776e62221971b504d2cdbdeffcdb06")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4156c2588515550fcbb6a3588eb6bff7a7fc5d33")]
 [assembly: System.Reflection.AssemblyProductAttribute("BpmnAnalyzer.Desktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BpmnAnalyzer.Desktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

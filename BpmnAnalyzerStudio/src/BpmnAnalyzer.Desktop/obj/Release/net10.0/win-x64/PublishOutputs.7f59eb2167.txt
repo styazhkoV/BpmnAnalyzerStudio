@@ -1,0 +1,13 @@
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/BpmnAnalyzer.Desktop.pdb
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/Assets/Web/css/app.css
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/Assets/Web/index.html
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/Assets/Web/js/app.js
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/Assets/Web/js/db.js
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/Assets/Web/js/requirements.js
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/Assets/Web/js/validator.js
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/libHarfBuzzSharp.pdb
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/libSkiaSharp.pdb
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/BpmnAnalyzer.Application.pdb
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/BpmnAnalyzer.Core.pdb
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/BpmnAnalyzer.Infrastructure.pdb
+/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Desktop/bin/Release/net10.0/win-x64/publish/BpmnAnalyzer.Desktop.exe

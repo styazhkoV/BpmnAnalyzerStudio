@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "tAzckLVR1Wo=",
+  "dgSpecHash": "bsbBn5hOeF4=",
   "success": true,
   "projectFilePath": "/Users/alexsnow/code/BpmnAnalyzerStudio/src/BpmnAnalyzer.Application/BpmnAnalyzer.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/alexsnow/.nuget/packages/microsoft.net.illink.tasks/10.0.12/microsoft.net.illink.tasks.10.0.12.nupkg.sha512",
+    "/Users/alexsnow/.nuget/packages/microsoft.netcore.app.runtime.win-x64/10.0.12/microsoft.netcore.app.runtime.win-x64.10.0.12.nupkg.sha512",
+    "/Users/alexsnow/.nuget/packages/microsoft.aspnetcore.app.runtime.win-x64/10.0.12/microsoft.aspnetcore.app.runtime.win-x64.10.0.12.nupkg.sha512"
+  ],
   "logs": []
 }
