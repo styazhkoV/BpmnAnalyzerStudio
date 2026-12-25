@@ -1,0 +1,5 @@
+
+# Build & publish artifacts
+**/bin/
+**/obj/
+**/publish/
